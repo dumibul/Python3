@@ -27,15 +27,15 @@
 Сравнить два файла обычным `difflib` (как в примере из документации):
 
 Быстрые примеры:
-  prepared_diff.py a.txt b.txt
-  prepared_diff.py one.py
-  prepared_diff.py --type text/plain a.bin b.bin
-  prepared_diff.py --filter python_reformat a.py b.py
-  prepared_diff.py --diff html --wrap 120 a.txt b.txt > diff.html
-  prepared_diff.py --metric quick a.txt b.txt
-  prepared_diff.py --filters a.py
-  prepared_diff.py --filters-all
-  prepared_diff.py --write-examples
+  - prepared_diff.py a.txt b.txt
+  - prepared_diff.py one.py
+  - prepared_diff.py --type text/plain a.bin b.bin
+  - prepared_diff.py --filter python_reformat a.py b.py
+  - prepared_diff.py --diff html --wrap 120 a.txt b.txt > diff.html
+  - prepared_diff.py --metric quick a.txt b.txt
+  - prepared_diff.py --filters a.py
+  - prepared_diff.py --filters-all
+  - prepared_diff.py --write-examples
 
   ```bash
 python prepared_diff.py a.txt b.txt 
